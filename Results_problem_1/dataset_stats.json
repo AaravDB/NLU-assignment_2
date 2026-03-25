@@ -1,0 +1,17 @@
+{
+    "Total Documents": 681,
+    "Total Tokens": 277396,
+    "Vocabulary Size": 16258,
+    "Top 10 Words": {
+        "jodhpur": 2811,
+        "engineering": 2743,
+        "lecture": 2737,
+        "student": 2567,
+        "department": 2429,
+        "system": 2346,
+        "course": 2044,
+        "iit": 1880,
+        "institute": 1879,
+        "iitj": 1804
+    }
+}
